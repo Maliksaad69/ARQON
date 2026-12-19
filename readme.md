@@ -63,7 +63,7 @@ ARQON uses LangGraph to coordinate specialized AI agents and manage investigatio
 |---|---|
 | Backend | Python, FastAPI |
 | Agent Orchestration | LangGraph |
-| LLM Runtime | llama.cpp |
+| LLM Runtime | llama.cpp https://llama.app/ |
 | LLM Integration | LangChain |
 | System Monitoring | psutil |
 | Container Monitoring | Docker SDK |
